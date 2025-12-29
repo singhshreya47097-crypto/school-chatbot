@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLA Chatbot</title>
+    
+    <style>
+     
+      /* Logo design */
+      #chatLogo {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        cursor: pointer;
+        box-shadow: 0 0 50px rgb(4, 8, 245,);
+      }
+
+      /* Place chatbot box just above the logo */
+      df-messenger {
+        position: fixed;
+        bottom: 10px;  /* chatbot will appear just above logo */
+        right: 20px;
+        height: 40px;
+        width: 40px;
+        display: none
+       }
+
+      /* Hide Dialogflow's default icon */
+      df-messenger > div{
+        display: none !important;
+      }
+    </style>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="bg-container">
+    <img id="school" src="school.jpg" alt="school logo" style="float:left; width:120px; ">
+    <header> 
+    <pre id="id">  Mount Learner Academy</pre>
+    </header>
+    <h1 id="AskMLA">AskMLA</h1>
+
+    <img id="img" src="logo 2.jpg" style ="margin: auto; display: block;">
+
+    <h2 id="h2"> Ask anything about the school on <b>AskMLA</b></h2>
+
+    <h4 id="p">Click the logo at the bottom-right to chat with MLA Bot!</h4>
+    </div>
+
+    <!-- Your Logo -->
+    <img src="logo.jpeg" id="chatLogo" alt="Chatbot Logo">
+
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+    chat-title="AskMLA"
+    agent-id="02416fc4-be10-445c-a7bf-5c61eecbd034"
+    language-code="en"
+    ></df-messenger>
+
+    <script>
+      const logo = document.getElementById('chatLogo');
+      const chat = document.querySelector('df-messenger');
+
+      // When the logo is clicked, show the chatbot
+      logo.onclick = function() {
+        chat.style.display = 'block'
+      };
+    </script>
+   
+  </body>
+</html>
