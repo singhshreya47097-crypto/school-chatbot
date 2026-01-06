@@ -1,11 +1,7 @@
 #id {
-    display:flex;
     text-align: center;
-    flex-grow: inherit ;
     font-family:fantasy;
-    font-size: 110px;
-    font-weight:300 px ;
-    font-style: bold;
+    font-size: 120px;
     color: #270400;
 }
 
@@ -84,7 +80,7 @@
   z-index: 1;
 }
 
-.bg-container pre,
+.bg-container span,
 .bg-container h1,
 .bg-container h2,
 .bg-container h4,
